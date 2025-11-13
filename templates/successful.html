@@ -1,0 +1,22 @@
+{% load static %}
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="{% static 'styles/successfull.css' %}">
+</head>
+<body>
+    <div class="form-successful" >
+        <h1>Registration successful!</h1>
+        <h1>Thank you for registering!</h1>
+        <div class="buttons">
+          <button type="submit"><a href="{% url 'index' %}">Go back</a></button>
+          <button type="submit"><a href="{% url 'login' %}">login</a></button>
+        </div>
+    </div>
+</body>
+</html>
+{% endblock %}
